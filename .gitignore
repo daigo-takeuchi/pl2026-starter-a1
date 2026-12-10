@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+# 仮想環境（GitHub に上げない）
+.venv/
+venv/
+# Jupyter・エディタ・OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# 実験結果（大きな結果を commit しない）
+results/
